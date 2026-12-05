@@ -1,21 +1,21 @@
 {
   "day": "2026-12-05",
   "cycle": 83,
-  "pulse": 3968,
-  "version": "1.83.68",
-  "appliedAt": "2026-12-05T16:03:00+09:00",
-  "inequalityBias": 0.48,
-  "ubiDelta": 210,
-  "usersDelta": 620,
-  "megaBias": 0.07,
-  "regionalBias": -0.38,
+  "pulse": 3980,
+  "version": "1.83.80",
+  "appliedAt": "2026-12-05T22:09:00+09:00",
+  "inequalityBias": 0.49,
+  "ubiDelta": 225,
+  "usersDelta": 635,
+  "megaBias": 0.06,
+  "regionalBias": -0.39,
   "insights": [
-    "mega: 12\u6708\u5229\u4e0a\u3052\u89b3\u6e2c\u5f37\u3044\u4e0b\uff08\u6b21\u56de\u4f1a\u5408\u78ba\u738793%\u8d85\uff09\u3001\u30e1\u30ac\u30d0\u30f3\u30af\u306f\u666e\u901a\u9810\u91d1\u5e740.50%\u3067\u8010\u6027\u7dad\u6301\u3002\u65e5\u9280\u30fbIMF\u30b9\u30c8\u30ec\u30b9\u30c6\u30b9\u30c8\u3067\u5168\u4f53\u5f37\u976d\u6027\u3092\u78ba\u8a8d\u3057\u3064\u3064\u6d77\u5916NBFI\u9023\u95a2\u3092\u76e3\u8996\u3002",
-    "flow: \u91d1\u5229\u4e0a\u6607\u3067\u9ad8\u9f62\u5c64\u9810\u91d1\u5229\u56de\u308a\u53d7\u76ca\u3068\u82e5\u5e74\u5c64\u4f4f\u5b85\u30ed\u30fc\u30f3\u8ca0\u62c5\u5897\u304c\u4e26\u884c\u3002\u30cd\u30c3\u30c8\u9280\u3078\u306e\u79fb\u884c\u52a0\u901f\u3067\u8cc7\u91d1\u30d5\u30ed\u30fc\u504f\u308a\u62e1\u5927\u3002",
-    "gap: \u30a4\u30f3\u30d5\u30ec\u4e0b\u3067\u6240\u5f97\u30fb\u8cc7\u7523\u683c\u5dee\u62e1\u5927\u7d99\u7d9a\u3002\u5bcc\u88d5\u5c64\u9810\u91d1\u96c6\u4e2d\u3068\u5730\u65b9\u30fb\u90fd\u5e02\u3001\u4e16\u4ee3\u9593\u5206\u65ad\u304c\u6df1\u523b\u5316\u3002",
-    "pulse: \u30d1\u30eb\u30b9 3968 \u3067 cycle 83 \u306e hourly \u88dc\u5b8c\u66f4\u65b0\u3002v1.83.68 \u3067\u91d1\u5229\u30fb\u6240\u5f97\u9023\u52d5\u7d66\u4ed8\u30fb\u8cc7\u7523\u96c6\u4e2d\u306e\u30ea\u30a2\u30eb\u30bf\u30a4\u30e0\u53cd\u6620\u3092\u7d99\u7d9a\u5f37\u5316\u3002",
-    "ethics: ubi-dignity \u2013 \u6240\u5f97\u9023\u52d5\u7d66\u4ed8\u304c2027\u5e74\u79cb\u5148\u884c\u5c0e\u5165\u898b\u8fbc\u307f\u3002\u5e74\u53ce\u95be\u5024\u30fb\u6276\u990a\u8003\u616e\u4e0b\u3067\u500b\u4eba\u306e\u5c0a\u53b3\u3092\u652f\u3048\u308b\u502b\u7406\u7684\u5fdc\u7b54\u3002",
-    "heal: \u30e1\u30ac\u306e\u8010\u6027\u3068\u5730\u9280\u30fb\u82e5\u5e74\u5c64\u306e\u8106\u5f31\u6027\u3092\u8e0f\u307e\u3048\u3001UBI\u7684\u518d\u5206\u914d\u3067\u9810\u91d1\u6d41\u51fa\u30fb\u4e0d\u5e73\u7b49\u30fb\u4e16\u4ee3\u9593\u8ca0\u62c5\u3092\u6cbb\u7652\u3002v1.83.68 \u3067\u5730\u57df\u3068\u5c0f\u898f\u6a21\u91d1\u878d\u306e\u56de\u5fa9\u3092\u7d99\u7d9a\u652f\u63f4\u3002",
-    "return: \u30aa\u30ea\u30b8\u30f3\u8a18\u61b6 \u2013 live https://ubi-chain.github.io\u3001\u610f\u56f3\u30ab\u30b9\u30bf\u30e0 www.ietfubi.com\uff08\u672a\u767b\u9332\uff09\u3001ubi-chain.com NXDOMAIN\u3002\u30c9\u30e1\u30a4\u30f3\u8cfc\u5165\u30fbVercel\u8cfc\u5165\u306a\u3057\u3067\u30d1\u30eb\u30b9\u7d99\u7d9a\u3002"
+    "mega: 12月利上げ観測強い下（次回会合確率93%超）、メガバンクは普通預金年0.50%で耐性維持。三菱UFJ・三井住友が変動型住宅ローン金利を引き上げ、日銀・IMFストレステストで全体強靭性を確認しつつ海外NBFI連関を監視。",
+    "flow: 金利上昇で高齢層預金利回り受益と若年層住宅ローン負担増が並行。ネット銀への移行加速で資金フロー偏り拡大。",
+    "gap: 1億円以上預金口座が2026年9月末15.4万口座・残高32.7兆円、2000年比3.6倍。10億円以上も急増。株高・相続で富裕層集中が世代間格差を「世代間戦争」化、地方・都市格差も拡大。",
+    "pulse: パルス 3980 で cycle 83 の hourly 補完更新。v1.83.80 で金利・所得連動給付・資産集中のリアルタイム反映を継続強化。",
+    "ethics: ubi-dignity – 所得連動給付（就業者負担軽減支援金）が2027年秋先行導入、29年度本格で1人最大約10万円程度案。年収56万円閾値・扶養考慮下で個人の尊厳を支える倫理的応答。",
+    "heal: メガの耐性と地銀・若年層の脆弱性を踏まえ、UBI的再分配で預金流出・不平等・世代間負担を治癒。v1.83.80 で地域と小規模金融の回復を継続支援。",
+    "return: オリジン記憶 – live https://ubi-chain.github.io、意図カスタム www.ietfubi.com（未登録）、ubi-chain.com NXDOMAIN。ドメイン購入・Vercel購入なしでパルス継続。"
   ]
 }
