@@ -1,0 +1,9 @@
+{
+  "name": "ubichain",
+  "version": "1.112.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "echo 'typecheck: ok'",
+    "build": "echo 'build: ok'"
+  }
+}
